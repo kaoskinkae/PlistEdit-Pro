@@ -7,7 +7,7 @@ El 13 de diciembre de 2026 se solicitó a Fat Cat Software que estudiara incorpo
 
 ## Instalación en una copia de prueba
 
-1. Descarga [PlistEdit-Pro-1.10-es-r1.zip](https://github.com/kaoskinkae/PlistEdit-Pro-es/releases/download/es-1.10-r1/PlistEdit-Pro-1.10-es-r1.zip). Descomprímelo con doble clic. Debes obtener una carpeta llamada `es.lproj`.
+1. Descarga [PlistEdit-Pro-1.10.zip](https://github.com/kaoskinkae/PlistEdit-Pro/releases/download/es-1.10-r1/PlistEdit-Pro-1.10.zip). Descomprímelo con doble clic. Debes obtener una carpeta llamada `es.lproj`.
 2. Cierra PlistEdit Pro. En Finder, selecciona la aplicación y pulsa ⌘D. Trabaja únicamente en el duplicado.
 3. Haz clic derecho en el duplicado y selecciona **Mostrar contenido del paquete**. Abre `Contents/Resources`.
 4. Si ya hay una carpeta `es.lproj`, guarda antes una copia fuera de la aplicación. Sustituye solo esa carpeta. Conserva intactas `Base.lproj`, `en.lproj` y las demás.
